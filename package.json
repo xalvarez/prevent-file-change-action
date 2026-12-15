@@ -43,7 +43,7 @@
     "eslint-plugin-prettier": "5.5.7",
     "jest": "30.5.2",
     "jest-circus": "30.5.2",
-    "js-yaml": "5.5.0",
+    "js-yaml": "5.5.1",
     "prettier": "3.10.2",
     "ts-jest": "29.4.15",
     "ts-node": "10.9.2",
