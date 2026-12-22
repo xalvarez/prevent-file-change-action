@@ -28,5 +28,12 @@ updates:
     directory: '/'
     schedule:
       interval: 'daily'
+    groups:
+      github-actions:
+        patterns:
+          - '*'
+        update-types:
+          - 'minor'
+          - 'patch'
     cooldown:
       default-days: 7
